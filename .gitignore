@@ -1,0 +1,8 @@
+.venv/
+data/raw/
+data/processed/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+# personal notes, not part of the project
+docs/personal_statement_notes.md
